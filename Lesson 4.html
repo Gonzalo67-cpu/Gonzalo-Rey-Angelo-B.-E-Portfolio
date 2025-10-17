@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Lesson 4 — CSS Selectors</title>
+  <link rel="stylesheet" href="lesson4_style.css" type="text/css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>TLE / ICT 9 — Lesson 4</h1>
+      <p class="lead">CSS Selectors</p>
+      <p class="meta"> Quarter 2 Lesson 5</p>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article>
+      <h2>Lesson 4: CSS Selectors</h2>
+      <p>In this lesson, you will learn about <strong>CSS selectors</strong> — the patterns used to target and style specific elements on a webpage.</p>
+      <p>Selectors are the foundation of CSS because they define which HTML elements will receive styling rules.</p>
+
+      <h3>What is a Selector?</h3>
+      <p>A <strong>selector</strong> is a part of a CSS rule that identifies which element(s) in an HTML document will be styled.  
+      It is followed by one or more declarations enclosed in braces.</p>
+      <div class="example-box">
+<pre><code>selector {
+  property: value;
+}</code></pre>
+      </div>
+
+      <h3>Types of CSS Selectors</h3>
+      <p>There are several types of selectors used to target HTML elements in different ways.</p>
+
+      <h4>1. Element Selector</h4>
+      <p>Targets HTML elements directly by their tag name.</p>
+      <div class="example-box">
+<pre><code>p {
+  color: blue;
+}</code></pre>
+      </div>
+      <p>This changes the color of all &lt;p&gt; elements to blue.</p>
+
+      <h4>2. Class Selector</h4>
+      <p>Targets elements with a specific class name. Class selectors use a period <code>.</code> followed by the class name.</p>
+      <div class="example-box">
+<pre><code>.highlight {
+  background-color: yellow;
+}</code></pre>
+      </div>
+      <p>To apply it, the HTML element must include the <code>class</code> attribute.</p>
+      <div class="example-box">
+<pre><code>&lt;p class="highlight"&gt;This is highlighted text.&lt;/p&gt;</code></pre>
+      </div>
+
+      <h4>3. ID Selector</h4>
+      <p>Targets an element with a unique ID. ID selectors use the hash symbol <code>#</code>.</p>
+      <div class="example-box">
+<pre><code>#main {
+  text-align: center;
+}</code></pre>
+      </div>
+      <p>This applies only to the element with <code>id="main"</code>.</p>
+
+      <h4>4. Group Selector</h4>
+      <p>Allows multiple selectors to share the same style rules, separated by commas.</p>
+      <div class="example-box">
+<pre><code>h1, h2, h3 {
+  color: cyan;
+}</code></pre>
+      </div>
+      <p>This styles all &lt;h1&gt;, &lt;h2&gt;, and &lt;h3&gt; elements together.</p>
+
+      <h4>5. Descendant Selector</h4>
+      <p>Targets elements that are nested within another element.</p>
+      <div class="example-box">
+<pre><code>div p {
+  color: lightblue;
+}</code></pre>
+      </div>
+      <p>This styles only paragraphs inside a &lt;div&gt;.</p>
+
+      <h4>6. Child Selector</h4>
+      <p>Targets elements that are direct children of a parent element using the <code>&gt;</code> symbol.</p>
+      <div class="example-box">
+<pre><code>ul > li {
+  font-weight: bold;
+}</code></pre>
+      </div>
+      <p>This affects only &lt;li&gt; elements that are direct children of a &lt;ul&gt;.</p>
+
+      <h4>7. Universal Selector</h4>
+      <p>Applies styles to all elements on the page using the asterisk <code>*</code>.</p>
+      <div class="example-box">
+<pre><code>* {
+  font-family: Arial;
+}</code></pre>
+      </div>
+
+      <h4>8. Pseudo-Class Selector</h4>
+      <p>Applies styles to elements in a specific state (like hover or focus). Pseudo-classes start with a colon <code>:</code>.</p>
+      <div class="example-box">
+<pre><code>a:hover {
+  color: red;
+}</code></pre>
+      </div>
+      <p>This changes the link color to red when a user hovers the mouse over it.</p>
+
+      <h3>Why Are Selectors Important?</h3>
+      <p>Selectors make CSS powerful by letting developers control how different parts of a webpage look and behave without modifying the HTML structure itself.</p>
+
+      <h3>Selector Specificity</h3>
+      <p>When multiple CSS rules target the same element, the browser uses <strong>specificity</strong> to determine which rule wins.  
+      The order of priority is generally:</p>
+      <ol>
+        <li>Inline styles (highest priority)</li>
+        <li>ID selectors</li>
+        <li>Class, attribute, and pseudo-class selectors</li>
+        <li>Element and pseudo-element selectors</li>
+      </ol>
+
+      <h3>Example Summary</h3>
+      <div class="example-box">
+<pre><code>
+* { margin: 0; }
+
+p { color: white; }
+
+.note { background-color: #002b55; }
+
+#title { text-align: center; }
+
+h1, h2 { color: cyan; }
+
+div p { color: lightblue; }
+
+ul > li { font-weight: bold; }
+
+a:hover { text-decoration: underline; color: #00ffff; }
+</code></pre>
+      </div>
+
+      <h3>Summary</h3>
+      <ul>
+        <li>CSS selectors determine which HTML elements are styled.</li>
+        <li>There are many types: element, class, ID, group, descendant, child, universal, and pseudo-class.</li>
+        <li>Selectors make web design flexible and efficient.</li>
+      </ul>
+
+      <hr>
+      <p><em>End of Lesson 4</em></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TLE / ICT 9 Gonzalo,Rey Angelo B.</p>
+    </div>
+  </footer>
+</body>
+</html>

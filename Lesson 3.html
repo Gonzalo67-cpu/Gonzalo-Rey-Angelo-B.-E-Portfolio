@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lesson 3 — Display, Div, and Span</title>
+  <link rel="stylesheet" href="lesson3_style.css" type="text/css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>TLE / ICT 9 — Lesson 3</h1>
+      <p class="lead">Display, Div, and Span</p>
+      <p class="meta">Quarter 2 Lesson 3</p>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article>
+<hr>
+      <h2>Lesson 3: Display, Div, and Span</h2>
+      <p>In this lesson, you will learn how to use the <strong>display</strong> property and the HTML tags <strong>&lt;div&gt;</strong> and <strong>&lt;span&gt;</strong> to structure and style webpages.</p>
+
+      <h3>What is the Display Property?</h3>
+      <p>The <strong>display</strong> property defines how an element is shown on a webpage — whether it takes up the full width, stays inline, or is hidden.</p>
+      <div class="example-box">
+<pre><code>display: block;
+display: inline;
+display: none;
+</code></pre>
+      </div>
+
+      <h3>Common Display Values</h3>
+      <ul>
+        <li><b>block</b> — Starts on a new line and takes the full width available (e.g., &lt;div&gt;, &lt;p&gt;, &lt;section&gt;).</li>
+        <li><b>inline</b> — Does not start on a new line, only takes the width it needs (e.g., &lt;span&gt;, &lt;a&gt;, &lt;strong&gt;).</li>
+        <li><b>none</b> — Hides the element completely from the page.</li>
+      </ul>
+
+      <h3>Block-Level Elements</h3>
+      <p>Block elements are used to group large sections of content. They always start on a new line and fill the width of their container.</p>
+      <ul>
+        <li>&lt;div&gt;</li>
+        <li>&lt;section&gt;</li>
+        <li>&lt;header&gt;</li>
+        <li>&lt;footer&gt;</li>
+      </ul>
+
+      <h3>Inline Elements</h3>
+      <p>Inline elements do not break the flow of text. They appear inside lines and only take as much width as needed.</p>
+      <ul>
+        <li>&lt;span&gt;</li>
+        <li>&lt;a&gt;</li>
+        <li>&lt;strong&gt;</li>
+        <li>&lt;em&gt;</li>
+      </ul>
+
+      <h3>The &lt;div&gt; Tag</h3>
+      <p>The <strong>&lt;div&gt;</strong> tag is a block-level element that groups HTML content for layout and styling purposes. It doesn’t add visible change by itself, but when styled with CSS, it becomes powerful for structure.</p>
+      <div class="example-box">
+<pre><code>&lt;div style="background-color: lightblue;"&gt;
+  &lt;p&gt;This text is inside a div.&lt;/p&gt;
+&lt;/div&gt;
+</code></pre>
+      </div>
+
+      <h3>The &lt;span&gt; Tag</h3>
+      <p>The <strong>&lt;span&gt;</strong> tag is an inline container used to style specific parts of text without affecting the layout of the entire line.</p>
+      <div class="example-box">
+<pre><code>&lt;p&gt;This is an &lt;span style="color: red;"&gt;important&lt;/span&gt; word.&lt;/p&gt;
+</code></pre>
+      </div>
+
+      <h3>Combining Div and Span</h3>
+      <p>Div and Span work together to separate structure and style. <b>Div</b> divides the layout into sections, while <b>Span</b> modifies small text areas within those sections.</p>
+
+      <h3>Using Display with Div and Span</h3>
+      <p>You can change how elements behave by altering their display property in CSS. For example, you can make a span act like a block element or hide a div.</p>
+      <div class="example-box">
+<pre><code>span {
+  display: block;
+}
+div {
+  display: none;
+}
+</code></pre>
+      </div>
+
+      <h3>Activity</h3>
+      <ol>
+        <li>What is the difference between block and inline elements?</li>
+        <li>Explain the uses of the &lt;div&gt; tag.</li>
+        <li>Explain the uses of the &lt;span&gt; tag.</li>
+        <li>What is the purpose of the display property?</li>
+      </ol>
+
+      <h3>Summary</h3>
+      <ul>
+        <li>The <b>display</b> property controls how elements are displayed.</li>
+        <li><b>Div</b> is a block-level element for grouping content.</li>
+        <li><b>Span</b> is an inline element for styling small text areas.</li>
+        <li>Both tags help organize and style web pages effectively.</li>
+      </ul>
+
+      <hr>
+      <p><em>End of Lesson 3 — Display, Div, and Span</em></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TLE / ICT 9 Gonzalo,Rey Angelo B.</p>
+    </div>
+  </footer>
+</body>
+</html>

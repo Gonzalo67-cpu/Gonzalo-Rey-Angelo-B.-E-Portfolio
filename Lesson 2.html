@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lesson 2 - Types of Style Sheets</title>
+  <link rel="stylesheet" href="lesson2_style.css" type="text/css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>TLE / ICT 9 - Lesson 2</h1>
+      <p class="lead">Types of Style Sheets in CSS</p>
+      <p class="meta">Quarter 2 Lesson 2</p>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article>
+      <h2>Lesson 2: Types of Style Sheets</h2>
+      <p>In this lesson, you will learn the different ways to apply Cascading Style Sheets (CSS) in an HTML document. These are Inline, Internal, and External style sheets.</p>
+
+      <h3>What is a Style Sheet?</h3>
+      <p>A <strong>style sheet</strong> is a file or section of code that defines how HTML elements should appear. CSS allows you to control color, font, size, spacing, layout, and many other design aspects of a webpage.</p>
+
+      <h3>Three Types of Style Sheets</h3>
+
+      <h4>1. Inline Style</h4>
+      <p>Inline styles are written directly inside an HTML element using the <code>style</code> attribute. This is used to apply a unique style to a single element only.</p>
+      <p>Example:</p>
+      <div class="example-box">
+        <code>&lt;p style="color: red;"&gt;This text is red.&lt;/p&gt;</code>
+      </div>
+      <p><strong>Advantages:</strong></p>
+      <ul>
+        <li>Quick and simple for small changes.</li>
+        <li>Affects only one specific element.</li>
+      </ul>
+      <p><strong>Disadvantages:</strong></p>
+      <ul>
+        <li>Difficult to maintain when there are many elements.</li>
+        <li>Mixes content with design, breaking separation of concerns.</li>
+      </ul>
+
+      <h4>2. Internal Style Sheet</h4>
+      <p>An internal style sheet is defined inside the <code>&lt;style&gt;</code> tag within the <code>&lt;head&gt;</code> section of an HTML document. It is used when a webpage has a unique design that will not be reused by others.</p>
+      <p>Example:</p>
+      <div class="example-box">
+<pre><code>&lt;head&gt;
+  &lt;style&gt;
+    h1 { color: blue; text-align: center; }
+  &lt;/style&gt;
+&lt;/head&gt;
+</code></pre>
+      </div>
+      <p><strong>Advantages:</strong></p>
+      <ul>
+        <li>Easy to manage for single-page websites.</li>
+        <li>CSS rules are stored in the same document as the HTML content.</li>
+      </ul>
+      <p><strong>Disadvantages:</strong></p>
+      <ul>
+        <li>Cannot be reused across multiple pages.</li>
+        <li>Increases HTML file size.</li>
+      </ul>
+
+      <h4>3. External Style Sheet</h4>
+      <p>The external style sheet method saves all CSS rules in a separate file with a <code>.css</code> extension. This file is linked to the HTML page using the <code>&lt;link&gt;</code> element inside the <code>&lt;head&gt;</code> section.</p>
+      <p>Example:</p>
+      <div class="example-box">
+<pre><code>&lt;head&gt;
+  &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+</code></pre>
+      </div>
+      <p><strong>Advantages:</strong></p>
+      <ul>
+        <li>Can be reused for multiple web pages.</li>
+        <li>Makes maintenance easier and ensures consistency.</li>
+      </ul>
+      <p><strong>Disadvantages:</strong></p>
+      <ul>
+        <li>Requires linking an external file.</li>
+        <li>The webpage might briefly load without styles if the CSS file loads slowly.</li>
+      </ul>
+
+      <h3>CSS Syntax</h3>
+      <p>CSS syntax is composed of two parts: a <strong>selector</strong> and one or more <strong>declarations</strong>.</p>
+      <div class="example-box">
+<pre><code>selector {
+  property: value;
+}</code></pre>
+      </div>
+      <p>Example:</p>
+      <div class="example-box">
+<pre><code>p {
+  color: blue;
+  text-align: center;
+}</code></pre>
+      </div>
+      <p>In the example above:</p>
+      <ul>
+        <li><strong>Selector:</strong> p (targets all paragraph elements)</li>
+        <li><strong>Property:</strong> color and text-align</li>
+        <li><strong>Value:</strong> blue and center</li>
+      </ul>
+
+      <h3>Importance of Cascading</h3>
+      <p>The "Cascading" part of CSS means that when multiple rules affect the same element, the browser decides which rule to apply based on order, specificity, and importance.</p>
+
+      <h3>Summary</h3>
+      <p>There are three main ways to apply CSS:</p>
+      <ul>
+        <li><strong>Inline</strong> - uses the style attribute within a tag.</li>
+        <li><strong>Internal</strong> - uses the &lt;style&gt; tag in the HTML &lt;head&gt;.</li>
+        <li><strong>External</strong> - uses a separate .css file linked to the HTML page.</li>
+      </ul>
+      <p>Among the three, <strong>external style sheets</strong> are the most practical and efficient because they allow multiple HTML pages to share the same design.</p>
+
+      <hr>
+      <p><em>End of Lesson 2 - Types of Style Sheets (from Q2L2 module)</em></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TLE / ICT 9 Gonzalo,Rey Angelo B.</p>
+    </div>
+  </footer>
+</body>
+</html>

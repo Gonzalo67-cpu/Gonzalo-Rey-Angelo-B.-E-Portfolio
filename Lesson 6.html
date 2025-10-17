@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Lesson 6 — Dimensions & Pseudo-Classes</title>
+  <link rel="stylesheet" href="lesson6_style.css" type="text/css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>TLE / ICT 9 — Lesson 6</h1>
+      <p class="lead">Dimensions and Pseudo-Classes</p>
+      <p class="meta">Quarter 2 Lesson 6</p>
+    </div>
+  </header>
+
+  <main class="container content">
+    <article>
+      <h2>Lesson 6: Dimensions and Pseudo-Classes</h2>
+      <p>This lesson focuses on setting dimensions such as width, height, and visibility, and on using pseudo-classes for interactive styles.</p>
+
+      <h3>CSS Dimension Properties</h3>
+      <table>
+        <tr><th>Property</th><th>Definition</th><th>Example</th></tr>
+        <tr><td>visibility</td><td>Controls whether an element is visible or hidden</td><td>visibility:hidden;</td></tr>
+        <tr><td>width</td><td>Sets the width of an element</td><td>width:200px;</td></tr>
+        <tr><td>height</td><td>Sets the height of an element</td><td>height:auto;</td></tr>
+        <tr><td>line-height</td><td>Sets spacing between lines</td><td>line-height:12px;</td></tr>
+        <tr><td>max-width</td><td>Sets the maximum width</td><td>max-width:100%;</td></tr>
+        <tr><td>min-height</td><td>Sets the minimum height</td><td>min-height:50px;</td></tr>
+      </table>
+
+      <h3>Example: Visibility Property</h3>
+      <div class="example-box">
+<pre><code>span { visibility: visible; }
+span.hidden { visibility: hidden; }</code></pre>
+      </div>
+
+      <h3>Example: Width & Height</h3>
+      <div class="example-box">
+<pre><code>#myDiv {
+  width: 300px;
+  height: 200px;
+  background-color: #33EBC0;
+}</code></pre>
+      </div>
+
+      <h3>Pseudo-Classes and Links</h3>
+      <p>Pseudo-classes define special states of elements such as links or hover interactions.  
+      The anchor (&lt;a&gt;) element has four main pseudo-classes:</p>
+      <ul>
+        <li><strong>:link</strong> — unvisited links</li>
+        <li><strong>:visited</strong> — visited links</li>
+        <li><strong>:hover</strong> — when the mouse is over the link</li>
+        <li><strong>:active</strong> — when the link is clicked</li>
+      </ul>
+
+      <div class="example-box">
+<pre><code>a:link { color: red; }
+a:visited { color: black; }
+a:hover { color: green; }
+a:active { color: blue; }</code></pre>
+      </div>
+
+      <p>Remember the correct order of pseudo-classes: <strong>LVHA</strong> (Link, Visited, Hover, Active).</p>
+
+      <h3>Practical Applications</h3>
+      <ul>
+        <li>Use <code>visibility:hidden</code> to hide an element without removing its space.</li>
+        <li>Use <code>display:none</code> to hide an element completely.</li>
+        <li>Use <code>:hover</code> to create interactive buttons or link effects.</li>
+      </ul>
+
+      <hr>
+      <p><em>End of Lesson 6 — Dimensions and Pseudo-Classes (from Q2L6 module)</em></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 TLE / ICT 9 Gonzalo, Rey Angelo B.</p>
+    </div>
+  </footer>
+</body>
+</html>
